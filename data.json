@@ -1,0 +1,26 @@
+{
+  "tags": [
+    {
+      "name": "double",
+      "className": "custom-double",
+      "cssRule": ".custom-double {\n\tfont-weight: bold;\n\tcolor: var(--text-accent);\n\ttext-decoration: underline;\n\ttext-decoration-color: var(--text-accent);\n\ttext-underline-offset: 2px;\n}\n\n.custom-double:hover {\n\topacity: 0.8;\n}",
+      "enabled": true,
+      "testText": "This is {double}sample text{/double} with your custom tag."
+    },
+    {
+      "name": "highlight",
+      "className": "custom-highlight",
+      "cssRule": ".custom-highlight {\n\tbackground: var(--background-modifier-accent);\n\tcolor: var(--text-normal);\n\tpadding: 2px 4px;\n\tborder-radius: 3px;\n}\n\n.theme-light .custom-highlight {\n\tbackground: #ffeb3b;\n\tcolor: #333;\n}\n\n.theme-dark .custom-highlight {\n\tbackground: #ffc107;\n\tcolor: #000;\n}\n\n.custom-highlight:hover {\n\topacity: 0.9;\n}",
+      "enabled": true,
+      "testText": "This is {highlight}highlighted text{/highlight} that works in both themes."
+    },
+    {
+      "name": "important",
+      "className": "custom-important",
+      "cssRule": ".custom-important {\n\tfont-weight: 600;\n\tcolor: var(--interactive-accent);\n\tborder-bottom: 2px solid var(--interactive-accent);\n\tpadding-bottom: 1px;\n}\n\n.custom-important:hover {\n\tcolor: var(--interactive-accent-hover);\n\tborder-color: var(--interactive-accent-hover);\n}",
+      "enabled": true,
+      "testText": "This is {important}important information{/important} that stands out."
+    }
+  ],
+  "version": "1.0.0"
+}

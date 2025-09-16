@@ -1,0 +1,11 @@
+{
+	"id": "obsidian-custom-tags",
+	"name": "Custom Tags",
+	"version": "1.0.0",
+	"minAppVersion": "0.15.0",
+	"description": "Add custom formatting with {double}text{/double} syntax for both reading view and live preview",
+	"author": "Custom Tags Developer",
+	"authorUrl": "",
+	"fundingUrl": "",
+	"isDesktopOnly": false
+}

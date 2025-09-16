@@ -1,0 +1,502 @@
+/* Custom Tags Plugin Styles */
+
+/* Settings Tab Styles */
+.custom-tag-disabled {
+    opacity: 0.6;
+}
+
+.custom-tag-disabled .setting-item-name {
+    text-decoration: line-through;
+}
+
+/* Modal Styles */
+.modal .validation-container {
+    margin-bottom: 1rem;
+}
+
+.validation-error {
+    color: #ff6b6b;
+    background: rgba(255, 107, 107, 0.1);
+    border: 1px solid rgba(255, 107, 107, 0.3);
+    padding: 0.75rem;
+    border-radius: var(--radius-s);
+    margin: 0.5rem 0;
+    font-size: 0.9em;
+    font-weight: 500;
+    line-height: 1.4;
+}
+
+.validation-warning {
+    color: #ffa726;
+    background: rgba(255, 167, 38, 0.1);
+    border: 1px solid rgba(255, 167, 38, 0.3);
+    padding: 0.75rem;
+    border-radius: var(--radius-s);
+    margin: 0.5rem 0;
+    font-size: 0.9em;
+    font-weight: 500;
+    line-height: 1.4;
+}
+
+.validation-success {
+    color: #66bb6a;
+    background: rgba(102, 187, 106, 0.1);
+    border: 1px solid rgba(102, 187, 106, 0.3);
+    padding: 0.75rem;
+    border-radius: var(--radius-s);
+    margin: 0.5rem 0;
+    font-size: 0.9em;
+    font-weight: 500;
+    line-height: 1.4;
+}
+
+/* Dark theme adjustments */
+.theme-dark .validation-error {
+    color: #ff8a80;
+    background: rgba(255, 138, 128, 0.15);
+    border-color: rgba(255, 138, 128, 0.4);
+}
+
+.theme-dark .validation-warning {
+    color: #ffcc02;
+    background: rgba(255, 204, 2, 0.15);
+    border-color: rgba(255, 204, 2, 0.4);
+}
+
+.theme-dark .validation-success {
+    color: #81c784;
+    background: rgba(129, 199, 132, 0.15);
+    border-color: rgba(129, 199, 132, 0.4);
+}
+
+/* Tag Preview Styles */
+.tag-preview-container {
+    padding: 1rem;
+    background: var(--background-secondary);
+    border-radius: var(--radius-s);
+    margin-top: 0.5rem;
+    border: 1px solid var(--background-modifier-border);
+}
+
+/* Modal Button Container */
+.modal-button-container {
+    display: flex;
+    justify-content: space-between;
+    gap: 1rem;
+    margin-top: 1.5rem;
+    padding-top: 1rem;
+    border-top: 1px solid var(--background-modifier-border);
+}
+
+.modal-button-container button {
+    flex: 1;
+    padding: 0.5rem 1rem;
+    border-radius: var(--radius-s);
+    border: 1px solid var(--background-modifier-border);
+    background: var(--interactive-normal);
+    color: var(--text-normal);
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.modal-button-container button:hover {
+    background: var(--interactive-hover);
+}
+
+.modal-button-container button.mod-cta {
+    background: var(--interactive-accent);
+    color: var(--text-on-accent);
+    border-color: var(--interactive-accent);
+}
+
+.modal-button-container button.mod-cta:hover {
+    background: var(--interactive-accent-hover);
+}
+
+/* Settings item improvements */
+.setting-item .setting-item-control {
+    display: flex;
+    gap: 0.5rem;
+    align-items: center;
+}
+
+/* CSS Textarea in modal */
+.modal textarea {
+    resize: vertical;
+    min-height: 150px;
+}
+
+/* CSS Rule section styling */
+.css-rule-section {
+    margin-top: 1.5rem;
+}
+
+.css-rule-separator {
+    height: 1px;
+    background: var(--background-modifier-border);
+    margin: 1rem 0;
+}
+
+.css-rule-section .setting-item-name {
+    font-size: var(--font-ui-medium);
+    font-weight: var(--font-weight-medium);
+    color: var(--text-normal);
+    margin-bottom: 0.25rem;
+}
+
+.css-rule-description {
+    margin-bottom: 0.5rem;
+    color: var(--text-muted);
+    line-height: 1.4;
+    font-size: var(--font-ui-small);
+}
+
+.css-rule-description code {
+    background: var(--background-modifier-border);
+    padding: 0.2rem 0.4rem;
+    border-radius: var(--radius-xs);
+    font-family: var(--font-monospace);
+    font-size: 0.9em;
+    color: var(--text-accent);
+}
+
+.css-rule-textarea {
+    width: 100%;
+    border: 1px solid var(--background-modifier-border);
+    border-radius: var(--radius-s);
+    padding: 0.75rem;
+    background: var(--background-primary);
+    color: var(--text-normal);
+    font-family: var(--font-monospace);
+    line-height: 1.4;
+    outline: none;
+    transition: border-color 0.2s ease;
+}
+
+.css-rule-textarea:focus {
+    border-color: var(--interactive-accent);
+    box-shadow: 0 0 0 2px var(--interactive-accent-hover);
+}
+
+/* Test Area Styles */
+.test-input-container,
+.test-output-container {
+    margin: 0.75rem 0;
+}
+
+.test-label {
+    font-size: var(--font-ui-small);
+    font-weight: var(--font-weight-medium);
+    color: var(--text-muted);
+    margin-bottom: 0.5rem;
+}
+
+/* Test output header with theme toggle */
+.test-output-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 0.5rem;
+}
+
+.theme-toggle-button {
+    padding: 0.25rem 0.5rem;
+    border: 1px solid var(--background-modifier-border);
+    border-radius: var(--radius-s);
+    background: var(--interactive-normal);
+    color: var(--text-normal);
+    font-size: var(--font-ui-smaller);
+    cursor: pointer;
+    transition: all 0.2s ease;
+    font-family: inherit;
+}
+
+.theme-toggle-button:hover {
+    background: var(--interactive-hover);
+    border-color: var(--interactive-accent);
+}
+
+.theme-toggle-button:active {
+    background: var(--interactive-accent);
+    color: var(--text-on-accent);
+}
+
+.test-input-textarea {
+    width: 100%;
+    border: 1px solid var(--background-modifier-border);
+    border-radius: var(--radius-s);
+    padding: 0.5rem;
+    background: var(--background-primary);
+    color: var(--text-normal);
+    font-family: var(--font-monospace);
+    font-size: var(--font-ui-small);
+    line-height: 1.4;
+    outline: none;
+    transition: border-color 0.2s ease;
+    resize: vertical;
+}
+
+.test-input-textarea:focus {
+    border-color: var(--interactive-accent);
+    box-shadow: 0 0 0 2px var(--interactive-accent-hover);
+}
+
+.test-output-area {
+    min-height: 40px;
+    max-height: 120px;
+    overflow-y: auto;
+    border: 1px solid var(--background-modifier-border);
+    border-radius: var(--radius-s);
+    padding: 0.75rem;
+    background: var(--background-secondary);
+    font-size: var(--font-ui-medium);
+    line-height: 1.5;
+    position: relative;
+}
+
+.test-output-area p {
+    margin: 0;
+}
+
+.test-output-area .mod-warning {
+    color: var(--text-warning);
+    font-style: italic;
+}
+
+/* Light theme test output */
+.test-output-area.theme-light {
+    background: #ffffff;
+    color: #2e3338;
+    border-color: #e1e4e8;
+}
+
+/* Dark theme test output */
+.test-output-area.theme-dark {
+    background: #1e1e1e;
+    color: #dcddde;
+    border-color: #3e4146;
+}
+
+/* Theme indicator */
+.test-output-area::before {
+    content: '';
+    position: absolute;
+    top: 0.5rem;
+    right: 0.5rem;
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    opacity: 0.3;
+}
+
+.test-output-area.theme-light::before {
+    background: #ffd700;
+}
+
+.test-output-area.theme-dark::before {
+    background: #6c7b7f;
+}
+
+/* Save and Apply button styling */
+.save-apply-container {
+    margin: 1rem 0;
+    text-align: right;
+}
+
+.save-apply-button {
+    padding: 0.5rem 1rem;
+    border-radius: var(--radius-s);
+    border: 1px solid var(--interactive-accent);
+    background: var(--interactive-accent);
+    color: var(--text-on-accent);
+    cursor: pointer;
+    transition: all 0.2s ease;
+    font-size: var(--font-ui-small);
+}
+
+.save-apply-button:hover {
+    background: var(--interactive-accent-hover);
+}
+
+.save-apply-button.mod-success {
+    background: var(--color-green);
+    border-color: var(--color-green);
+}
+
+.save-apply-button.mod-success:hover {
+    background: var(--color-green);
+}
+
+/* Dangerous Settings Section */
+.dangerous-settings-separator {
+    margin: 2rem 0 1.5rem 0;
+    border: none;
+    height: 1px;
+    background: var(--background-modifier-border);
+}
+
+.dangerous-settings-section {
+    background: rgba(255, 0, 0, 0.05);
+    border: 1px solid rgba(255, 0, 0, 0.2);
+    border-radius: var(--radius-m);
+    padding: 1.5rem;
+    margin: 1rem 0;
+}
+
+.theme-dark .dangerous-settings-section {
+    background: rgba(255, 100, 100, 0.1);
+    border-color: rgba(255, 100, 100, 0.3);
+}
+
+.dangerous-settings-title {
+    color: #d73502;
+    margin: 0 0 0.5rem 0;
+    font-size: 1.1em;
+    font-weight: 600;
+}
+
+.theme-dark .dangerous-settings-title {
+    color: #ff6b6b;
+}
+
+.dangerous-settings-warning {
+    color: var(--text-muted);
+    font-style: italic;
+    margin: 0 0 1rem 0;
+    font-size: 0.9em;
+}
+
+/* Confirmation Modal Styles */
+.confirmation-modal {
+    min-width: 400px;
+    max-width: 500px;
+}
+
+.confirmation-title {
+    color: var(--text-normal);
+    margin: 0 0 1rem 0;
+    text-align: center;
+}
+
+.confirmation-title-danger {
+    color: #d73502;
+    margin: 0 0 1rem 0;
+    text-align: center;
+}
+
+.theme-dark .confirmation-title-danger {
+    color: #ff6b6b;
+}
+
+.confirmation-icon-container {
+    display: flex;
+    justify-content: center;
+    margin: 1rem 0;
+}
+
+.confirmation-icon-danger {
+    font-size: 3rem;
+    animation: pulse 2s infinite;
+}
+
+@keyframes pulse {
+    0% { opacity: 1; }
+    50% { opacity: 0.6; }
+    100% { opacity: 1; }
+}
+
+.confirmation-message {
+    text-align: center;
+    margin: 1rem 0;
+    line-height: 1.5;
+    color: var(--text-normal);
+}
+
+.confirmation-details {
+    background: var(--background-secondary);
+    border-radius: var(--radius-s);
+    padding: 1rem;
+    margin: 1rem 0;
+    border-left: 3px solid var(--interactive-accent);
+}
+
+.confirmation-details li {
+    margin: 0.5rem 0;
+    color: var(--text-muted);
+}
+
+.confirmation-warning-notice {
+    background: rgba(255, 0, 0, 0.1);
+    border: 1px solid rgba(255, 0, 0, 0.3);
+    border-radius: var(--radius-s);
+    padding: 0.75rem;
+    margin: 1rem 0;
+    text-align: center;
+    color: #d73502;
+}
+
+.theme-dark .confirmation-warning-notice {
+    background: rgba(255, 100, 100, 0.15);
+    border-color: rgba(255, 100, 100, 0.4);
+    color: #ff6b6b;
+}
+
+.confirmation-button-container {
+    display: flex;
+    justify-content: space-between;
+    gap: 1rem;
+    margin-top: 2rem;
+}
+
+.confirmation-button-cancel,
+.confirmation-button-confirm,
+.confirmation-button-danger {
+    flex: 1;
+    padding: 0.75rem 1rem;
+    border-radius: var(--radius-s);
+    border: 1px solid var(--background-modifier-border);
+    cursor: pointer;
+    transition: all 0.2s ease;
+    font-size: var(--font-ui-medium);
+    font-weight: 500;
+}
+
+.confirmation-button-cancel {
+    background: var(--interactive-normal);
+    color: var(--text-normal);
+}
+
+.confirmation-button-cancel:hover {
+    background: var(--interactive-hover);
+}
+
+.confirmation-button-confirm {
+    background: var(--interactive-accent);
+    color: var(--text-on-accent);
+    border-color: var(--interactive-accent);
+}
+
+.confirmation-button-confirm:hover {
+    background: var(--interactive-accent-hover);
+}
+
+.confirmation-button-danger {
+    background: #d73502;
+    color: white;
+    border-color: #d73502;
+}
+
+.confirmation-button-danger:hover {
+    background: #b8290e;
+    border-color: #b8290e;
+}
+
+.theme-dark .confirmation-button-danger {
+    background: #ff4757;
+    border-color: #ff4757;
+}
+
+.theme-dark .confirmation-button-danger:hover {
+    background: #ff3742;
+    border-color: #ff3742;
+}
